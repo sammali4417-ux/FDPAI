@@ -1,0 +1,2 @@
+# FDPAI
+AI workshop
